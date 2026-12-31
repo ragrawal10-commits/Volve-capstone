@@ -2,7 +2,7 @@
 
 Capstone project using Equinor's open **Volve** North Sea field data, organised in five parts.
 
-**GitHub repository:** [github.com/ragrawal10-commits/Volve-capstone](https://github.com/ragrawal10-commits/Volve-capstone)
+**GitHub repository:** [github.com/ragrawal10-commits/Volve-capstone](https://github.com/ragrawal10-commits/Volve-capstone-EDA)
 
 | Part | Topic | Notebook | Report | Status |
 |---|---|---|---|---|
